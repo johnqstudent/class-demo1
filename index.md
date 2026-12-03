@@ -5,4 +5,4 @@
 
 [part two](part_two) | [part three](part_three)
 
-![image](demo-image.png)
+![image](sample-image.png)
