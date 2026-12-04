@@ -1,9 +1,8 @@
 # remote_theme: pages-themes/architect@v0.2.0
-remote_theme: pages-themes/hacker@v0.2.0
+# remote_theme: pages-themes/hacker@v0.2.0
+theme: minima
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
-plugins:
-- jekyll-remote-theme
 title: John Q Student's Project
 description: PDAP for HIST 3000 Fall 2026
 author: John Q Student
